@@ -1,0 +1,38 @@
+﻿{
+  "Groups": [
+    {
+      "FilePath": "\\Reference Values\\Blood\\Liver Function Tests (LFT).csv",
+      "Description": "Liver Function Test consists of a panel of biochemical markers for testing and estimating the normal function of liver and identify dysfunction and their degree.",
+      "Authors": [
+        "Dr. Umashankar B \u003Cshankarbus04082001@hotmail.com\u003E"
+      ],
+      "Tags": [
+        "lft",
+        "liver function",
+        "liver function tests"
+      ],
+      "Title": "Liver Function Tests (LFT)",
+      "Id": "Symptum.ReferenceValues.Blood.LFT",
+      "Uri": "symptum://referencevalues/blood/lft"
+    },
+    {
+      "FilePath": "\\Reference Values\\Blood\\Coagulation Profile.csv",
+      "Description": "Coagulation profile is a set of tests to detect clotting and the time taken.",
+      "Authors": [
+        "Dr. Umashankar B \u003Cshankarbus04082001@hotmail.com\u003E"
+      ],
+      "Tags": [
+        "coagulation profile",
+        "pt",
+        "inr",
+        "aptt"
+      ],
+      "Title": "Coagulation Profile",
+      "Id": "Symptum.ReferenceValues.Blood.CoagulationProfile",
+      "Uri": "symptum://referencevalues/blood/coagulationprofile"
+    }
+  ],
+  "Title": "Blood",
+  "Id": "Symptum.ReferenceValues.Blood",
+  "Uri": "symptum://referencevalues/blood"
+}

@@ -1,0 +1,20 @@
+﻿{
+  "$feature": "referenceValues",
+  "Families": [
+    "\\Reference Values\\Blood.json"
+  ],
+  "Description": "Comprehensive collection of reference values.",
+  "Version": "0.0.1",
+  "Authors": [
+    "Dr. Umashankar B \u003Cshankarbus04082001@hotmail.com\u003E"
+  ],
+  "Tags": [
+    "reference",
+    "values",
+    "laboratory",
+    "lab"
+  ],
+  "Title": "Reference Values",
+  "Id": "Symptum.ReferenceValues",
+  "Uri": "symptum://referencevalues"
+}
