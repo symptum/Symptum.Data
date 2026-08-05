@@ -30,6 +30,22 @@
       "Title": "Coagulation Profile",
       "Id": "Symptum.ReferenceValues.Blood.CoagulationProfile",
       "Uri": "symptum://referencevalues/blood/coagulationprofile"
+    },
+    {
+      "FilePath": "\\Reference Values\\Blood\\Renal Function Tests (RFT).csv",
+      "Description": "Renal Function Test consists of a panel of biochemical markers for testing and estimating the normal function of kidneys and identify dysfunction and their degree.",
+      "Authors": [
+        "Dr. Umashankar B \u003Cshankarbus04082001@hotmail.com\u003E"
+      ],
+      "Tags": [
+        "rft",
+        "renal function tests",
+        "urea",
+        "creatinine"
+      ],
+      "Title": "Renal Function Tests (RFT)",
+      "Id": "Symptum.ReferenceValues.Blood.RFT",
+      "Uri": "symptum://referencevalues/blood/rft"
     }
   ],
   "Title": "Blood",

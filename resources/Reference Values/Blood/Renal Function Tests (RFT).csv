@@ -1,0 +1,5 @@
+﻿Id,Title,Entries
+urea,Urea (U),"{""Title"":""Normal"",""Quantities"":[""[15, 40] mg/dL""]}"
+creat,Creatinine (Cr),"{""Title"":""Adult Male"",""Quantities"":[""[0.7, 1.4] mg/dL""]};{""Title"":""Adult Female"",""Quantities"":[""[0.6, 1.3] mg/dL""]};{""Title"":""Children"",""Quantities"":[""[0.4, 1.2] mg/dL""]}"
+ua,Uric Acid (UA),"{""Title"":""Adult Male"",""Quantities"":[""[3, 7] mg/dL""]};{""Title"":""Adult Female"",""Quantities"":[""[2, 5] mg/dL""]};{""Title"":""Children"",""Quantities"":[""[2, 5.5] mg/dL""]}"
+bun,Blood Urea Nitrogen (BUN),"{""Title"":""Normal"",""Quantities"":[""[8, 20] mg/dL""]}"
