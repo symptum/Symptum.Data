@@ -1,4 +1,4 @@
-﻿Id,Title,Entries
-pt,Prothrombin Time (PT),"{""Title"":""Normal"",""Quantities"":[""[11, 15] s""],""Inference"":"""",""Remarks"":""""}"
-inr,International Normalized Ratio (INR),"{""Title"":""Normal"",""Quantities"":[""[0.9, 1.3]""],""Inference"":"""",""Remarks"":""""}"
-aptt,Activated Partial Thromboplastin Time (aPTT),"{""Title"":""Normal"",""Quantities"":[""[25, 40] s""],""Inference"":"""",""Remarks"":""""}"
+Id,Title,Entries
+pt,Prothrombin Time (PT),"{""Title"":""Normal"",""Quantities"":[""[11, 15] s""]}"
+inr,International Normalized Ratio (INR),"{""Title"":""Normal"",""Quantities"":[""[0.9, 1.3]""]}"
+aptt,Activated Partial Thromboplastin Time (aPTT),"{""Title"":""Normal"",""Quantities"":[""[25, 40] s""]}"
